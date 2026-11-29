@@ -42,7 +42,8 @@
         intro
           .from(".hero__background", { autoAlpha: 0, y: 40, duration: 0.8 }, 0)
           .from(".hero__art--ribbon .hero__reveal", { clipPath: "inset(0% 100% 0% 0%)", duration: 1.2, ease: "power3.inOut" }, 0.1)
-          .from(".hero__title-mask > span", { yPercent: 110, duration: 0.9, stagger: 0.15, ease: "power3.out" }, 0.3)
+          // 제목은 큰 글자가 급하게 튀어나오지 않도록 두 줄을 여유 있게 드러냅니다.
+          .from(".hero__title-mask > span", { yPercent: 110, duration: 1.6, stagger: 0.25, ease: "power2.out" }, 0.3)
           .from(".hero__art--upper .hero__reveal, .hero__art--lower .hero__reveal", { autoAlpha: 0, y: 30, duration: 0.8, stagger: 0.15 }, 0.4)
           .from(bubbles, { autoAlpha: 0, y: 24, duration: 0.6, stagger: 0.1 }, 0.5)
           .from(".hero__eyebrow, .hero__subtitle", { autoAlpha: 0, y: 24, duration: 0.7 }, 0.7)
@@ -66,6 +67,14 @@
         });
       });
 
+      // 자격증·기술은 제목과 아이콘을 같은 래퍼로 이동시켜 함께 드러냅니다.
+      $("[data-reveal-group]").each(function () {
+        gsap.from(this.querySelector(".resume-block__content"), {
+          yPercent: 110, duration: 1.1, ease: "power3.out",
+          scrollTrigger: { trigger: this, start: "top 80%", toggleActions: "play none none reverse" }
+        });
+      });
+
       const showcase = document.querySelector(".showcase");
       const viewport = showcase.querySelector(".showcase__viewport");
       const track = showcase.querySelector(".showcase__track");
@@ -74,12 +83,21 @@
         // PC의 목업은 세로 스크롤을 가로 이동 거리와 연동합니다.
         showcase.classList.add("is-enhanced");
         viewport.scrollLeft = 0;
-        horizontal = gsap.to(track, {
-          x: () => -(track.scrollWidth - viewport.clientWidth), ease: "none",
-          scrollTrigger: {
-            id: "showcase", trigger: showcase, start: "top top",
-            end: () => "+=" + (track.scrollWidth - viewport.clientWidth),
-            pin: true, scrub: 1, invalidateOnRefresh: true
+        const travelDistance = () => Math.max(0, track.scrollWidth - viewport.clientWidth);
+        const travelScroll = () => travelDistance() * 1.35;
+        const holdScroll = () => window.innerHeight * 0.85;
+        // 이동 속도를 늦추고 마지막 이미지 도달 후에도 화면을 고정해 풋터 전환에 여유를 둡니다.
+        horizontal = gsap.timeline()
+          .to(track, { x: () => -travelDistance(), duration: travelScroll(), ease: "none" })
+          .to({}, { duration: holdScroll() });
+        ScrollTrigger.create({
+          id: "showcase", trigger: showcase, start: "top top",
+          end: () => "+=" + (travelScroll() + holdScroll()),
+          animation: horizontal, pin: true, scrub: 0.6, invalidateOnRefresh: true,
+          onRefreshInit: function () {
+            const phases = horizontal.getChildren();
+            phases[0].duration(travelScroll());
+            phases[1].duration(holdScroll()).startTime(travelScroll());
           }
         });
         // 고정된 가로 영역도 방향키와 Home/End 키로 탐색할 수 있습니다.
@@ -87,10 +105,11 @@
           if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
           event.preventDefault();
           const trigger = horizontal.scrollTrigger;
-          const step = (trigger.end - trigger.start) / 2;
-          const target = event.key === "Home" ? trigger.start : event.key === "End" ? trigger.end
+          const travelEnd = trigger.start + (trigger.end - trigger.start) * travelScroll() / (travelScroll() + holdScroll());
+          const step = (travelEnd - trigger.start) / 2;
+          const target = event.key === "Home" ? trigger.start : event.key === "End" ? travelEnd
             : window.scrollY + (event.key === "ArrowRight" ? step : -step);
-          window.scrollTo(0, gsap.utils.clamp(trigger.start, trigger.end, target));
+          window.scrollTo(0, gsap.utils.clamp(trigger.start, travelEnd, target));
         });
       }
 

@@ -24,10 +24,10 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 .hero__name { font-weight: 500; letter-spacing: .02em; }
 .hero__content { padding-top: 173px; }
 .hero__eyebrow { font-size: 20px; font-weight: 400; line-height: 28px; letter-spacing: .04em; }
-.hero__title { margin: 22px 0 0 -8px; font-size: 144px; font-weight: 500; line-height: 148px; letter-spacing: -.05em; }
+.hero__title { display: flex; flex-direction: column; gap: .046875em; margin: 22px 0 0; font-size: 128px; font-weight: 500; line-height: 148px; letter-spacing: -.05em; }
 .hero__title-mask { display: block; overflow: clip; }
 .hero__title-mask > span { display: block; }
-.hero__subtitle { margin-top: 49px; font: 400 28px/42px "Noto Sans KR", sans-serif; letter-spacing: -.01em; }
+.hero__subtitle { margin-top: 43px; font: 400 28px/42px "Noto Sans KR", sans-serif; letter-spacing: -.01em; }
 /* 두 번째 프레임: 인물 사진과 오른쪽 소개·이력 그리드 */
 .profile { min-height: 950px; }
 .profile__inner { width: min(calc(100% - 80px), 1400px); margin-inline: auto; padding: 86px 0 139px; }
@@ -43,6 +43,8 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 .profile__intro { margin-top: 38px; font-size: 24px; line-height: 40px; letter-spacing: -.24px; color: var(--muted); word-break: keep-all; }
 .profile__resume { display: grid; grid-template-columns: 450px minmax(0, 1fr); column-gap: 28px; row-gap: 50px; margin-top: 80px; }
 .resume-block h3 { font-size: 22px; font-weight: 500; line-height: 28px; letter-spacing: -.22px; margin-bottom: 12px; }
+/* 제목과 아이콘을 한 마스크 안에서 함께 올려 표시합니다. */
+.resume-block[data-reveal-group] { overflow: clip; }
 .resume-block p { font-size: 18px; line-height: 28px; letter-spacing: -.18px; color: var(--muted); }
 .skills { padding-top: 4px; }
 .certificate__badges, .skills__icons { display: flex; gap: 12px; align-items: center; }
@@ -87,7 +89,7 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
  .hero { height: min(950px, 100svh); min-height: 740px; }
  .hero__header { padding-top: 64px; }
  .hero__content { padding-top: 150px; }
- .hero__title { font-size: clamp(88px, 10vw, 144px); line-height: 1.027778; }
+ .hero__title { font-size: clamp(88px, 8.888889vw, 128px); line-height: 1.15625; }
  .hero__subtitle { font-size: clamp(22px, 2vw, 28px); }
  .profile__body { gap: clamp(48px, 7vw, 120px); grid-template-columns: 280px minmax(0, 1fr); }
  .profile__portrait { width: 280px; height: auto; aspect-ratio: 320 / 426; }
