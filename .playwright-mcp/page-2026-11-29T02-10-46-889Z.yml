@@ -1,0 +1,901 @@
+- generic [active] [ref=e1]:
+  - link "예제로 바로 가기" [ref=e2] [cursor=pointer]:
+    - /url: "#collection"
+  - banner [ref=e3]:
+    - link "Scroll Lab 처음으로" [ref=e4] [cursor=pointer]:
+      - /url: "#"
+      - generic [aria-hidden] [ref=e5]: ↘
+      - text: scroll
+      - generic [ref=e6]: lab
+      - generic [ref=e7]: .
+    - navigation "메인 메뉴" [ref=e8]:
+      - link "애니메이션 탐색 30" [ref=e9] [cursor=pointer]:
+        - /url: "#collection"
+      - link "CodePen 사용법" [ref=e10] [cursor=pointer]:
+        - /url: "#guide"
+    - link "GSAP 문서" [ref=e11] [cursor=pointer]:
+      - /url: https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+      - text: GSAP 문서
+      - generic [aria-hidden] [ref=e12]: ↗
+  - main [ref=e13]:
+    - region "스크롤이 만드는 웹의 다양한 움직임." [ref=e14]:
+      - generic [ref=e15]:
+        - paragraph [ref=e16]: A LITTLE SCROLL, A LOT OF POSSIBILITIES
+        - heading "스크롤이 만드는 웹의 다양한 움직임." [level=1] [ref=e18]: 스크롤이 만드는웹의 다양한 움직임.
+        - paragraph [ref=e19]: 이름만으로는 알기 어려운 애니메이션.직접 스크롤해 보고, 내 디자인에 맞는 움직임을 골라보세요.
+        - link "30가지 움직임 둘러보기" [ref=e20] [cursor=pointer]:
+          - /url: "#collection"
+          - generic [aria-hidden] [ref=e22]: ↓
+        - generic [ref=e23]:
+          - generic [ref=e24]: HTML
+          - generic [ref=e25]: CSS
+          - generic [ref=e26]: JavaScript
+          - generic [ref=e28]: ✳ GSAP + ScrollTrigger
+      - generic [aria-hidden] [ref=e29]:
+        - generic [ref=e31]: +
+        - generic [ref=e32]: +
+        - generic [ref=e33]: SCROLL TO EXPLORE
+        - generic [ref=e34]: "X: 120 / Y: 360"
+        - generic [ref=e38]: ↓
+        - generic [ref=e40]: "scrub: 1"
+        - generic [ref=e42]:
+          - text: "y:"
+          - strong [ref=e43]: −80
+          - generic [ref=e44]: px
+        - generic [ref=e45]:
+          - generic [ref=e46]: 01 — INFINITE POSSIBILITIES
+          - generic [ref=e47]: ↘
+    - region "어떤 움직임을 찾고 있나요?" [ref=e48]:
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - paragraph [ref=e51]: THE MOTION COLLECTION
+          - heading "어떤 움직임을 찾고 있나요?" [level=2] [ref=e52]
+        - paragraph [ref=e53]:
+          - text: 미리보기를 열고, 안에서 스크롤해 보세요.
+          - generic [aria-hidden] [ref=e54]: ↙
+      - group "학습 과정" [ref=e55]:
+        - button "EXPLORE ALL 전체 도감 30 ↗ 기본 움직임부터 완성된 장면까지" [pressed] [ref=e56] [cursor=pointer]:
+          - generic [ref=e57]: EXPLORE ALL
+          - generic [ref=e58]:
+            - text: 전체 도감
+            - generic [ref=e59]: "30"
+            - generic [ref=e60]: ↗
+          - generic [ref=e61]: 기본 움직임부터 완성된 장면까지
+        - button "STEP 01 / FOUNDATIONS 기본 효과 12 ↗ 한 가지 움직임의 원리를 익혀요" [ref=e62] [cursor=pointer]:
+          - generic [ref=e63]: STEP 01 / FOUNDATIONS
+          - generic [ref=e64]:
+            - text: 기본 효과
+            - generic [ref=e65]: "12"
+            - generic [ref=e66]: ↗
+          - generic [ref=e67]: 한 가지 움직임의 원리를 익혀요
+        - button "STEP 02 / COMBINATIONS 심화 활용 8 ↗ 효과를 연결해 장면을 만들어요" [ref=e68] [cursor=pointer]:
+          - generic [ref=e69]: STEP 02 / COMBINATIONS
+          - generic [ref=e70]:
+            - text: 심화 활용
+            - generic [ref=e71]: "8"
+            - generic [ref=e72]: ↗
+          - generic [ref=e73]: 효과를 연결해 장면을 만들어요
+        - button "STEP 03 / REAL-WORLD MOTION 실무 응용 10 ↗ 속도·방향·경로로 경험을 확장해요" [ref=e74] [cursor=pointer]:
+          - generic [ref=e75]: STEP 03 / REAL-WORLD MOTION
+          - generic [ref=e76]:
+            - text: 실무 응용
+            - generic [ref=e77]: "10"
+            - generic [ref=e78]: ↗
+          - generic [ref=e79]: 속도·방향·경로로 경험을 확장해요
+      - generic [ref=e80]:
+        - generic [ref=e81]: ↳
+        - paragraph [ref=e82]: 작은 움직임을 익히고, 하나의 웹사이트 경험으로 연결해 보세요.
+        - generic [ref=e83]: 기본 12 + 심화 8 + 실무 10
+      - generic [ref=e84]:
+        - group "애니메이션 종류" [ref=e85]:
+          - button "전체 유형" [pressed] [ref=e86] [cursor=pointer]
+          - button "기본 등장" [ref=e87] [cursor=pointer]
+          - button "스크롤 연동" [ref=e88] [cursor=pointer]
+          - button "화면 고정" [ref=e89] [cursor=pointer]
+          - button "♡ 저장한 효과 0" [ref=e90] [cursor=pointer]:
+            - text: ♡ 저장한 효과
+            - generic [ref=e91]: "0"
+        - generic [ref=e92]:
+          - generic [aria-hidden] [ref=e93]: ⌕
+          - searchbox "효과 이름 검색" [ref=e94]
+      - generic [ref=e95]:
+        - generic [ref=e96]: 30개의 애니메이션
+        - generic [ref=e97]: 기본·심화·실무 응용을 함께 비교해 보세요
+      - generic [ref=e98]:
+        - article [ref=e99]:
+          - button "페이드 업 미리보기 열기" [ref=e100] [cursor=pointer]:
+            - generic [ref=e102]:
+              - generic [ref=e103]: EXPERIMENT 01
+              - generic [ref=e104]: ↗
+            - generic [ref=e105]:
+              - generic [ref=e106]:
+                - text: Hello,scroll.
+                - generic [ref=e107]: A SOFTER WAY TO APPEAR
+              - generic [ref=e108]: ↑
+            - generic [ref=e109]: FADE UP / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e110]: ↗
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - generic [ref=e113]: "01"
+              - generic [ref=e114]: Fade Up
+              - button "페이드 업 저장" [ref=e115] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e116]:
+              - button "페이드 업" [ref=e117] [cursor=pointer]
+            - paragraph [ref=e118]: 투명했던 요소가 아래에서 부드럽게 나타나요.
+            - generic [ref=e119]:
+              - generic [ref=e120]:
+                - generic [ref=e121]: 기본 효과
+                - generic [ref=e122]: 기본 등장
+              - generic [ref=e123]: 난이도 입문
+        - article [ref=e125]:
+          - button "순차 등장 미리보기 열기" [ref=e126] [cursor=pointer]:
+            - generic [ref=e128]:
+              - generic [ref=e129]: EXPERIMENT 02
+              - generic [ref=e130]: ↗
+            - generic [ref=e131]:
+              - generic [ref=e132]: "01"
+              - generic [ref=e133]: "02"
+              - generic [ref=e134]: "03"
+            - generic [ref=e135]: STAGGER REVEAL / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e136]: ↗
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - generic [ref=e139]: "02"
+              - generic [ref=e140]: Stagger Reveal
+              - button "순차 등장 저장" [ref=e141] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e142]:
+              - button "순차 등장" [ref=e143] [cursor=pointer]
+            - paragraph [ref=e144]: 여러 요소가 일정한 간격을 두고 차례로 등장해요.
+            - generic [ref=e145]:
+              - generic [ref=e146]:
+                - generic [ref=e147]: 기본 효과
+                - generic [ref=e148]: 기본 등장
+              - generic [ref=e149]: 난이도 입문
+        - article [ref=e151]:
+          - button "좌우 슬라이드 미리보기 열기" [ref=e152] [cursor=pointer]:
+            - generic [ref=e154]:
+              - generic [ref=e155]: EXPERIMENT 03
+              - generic [ref=e156]: ↗
+            - generic [ref=e157]:
+              - generic [ref=e162]: Comingtogether.
+              - generic [ref=e163]: ←
+            - generic [ref=e164]: SLIDE IN / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e165]: ↗
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - generic [ref=e168]: "03"
+              - generic [ref=e169]: Slide In
+              - button "좌우 슬라이드 저장" [ref=e170] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e171]:
+              - button "좌우 슬라이드" [ref=e172] [cursor=pointer]
+            - paragraph [ref=e173]: 양쪽 콘텐츠가 안으로 들어오며 한 장면을 완성해요.
+            - generic [ref=e174]:
+              - generic [ref=e175]:
+                - generic [ref=e176]: 기본 효과
+                - generic [ref=e177]: 기본 등장
+              - generic [ref=e178]: 난이도 입문
+        - article [ref=e180]:
+          - button "텍스트 리빌 미리보기 열기" [ref=e181] [cursor=pointer]:
+            - generic [ref=e183]:
+              - generic [ref=e184]: EXPERIMENT 04
+              - generic [ref=e185]: ↗
+            - generic [ref=e186]:
+              - generic [ref=e187]: Make it
+              - generic [ref=e188]: meaningful.
+            - generic [ref=e190]: TEXT REVEAL / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e191]: ↗
+          - generic [ref=e192]:
+            - generic [ref=e193]:
+              - generic [ref=e194]: "04"
+              - generic [ref=e195]: Text Reveal
+              - button "텍스트 리빌 저장" [ref=e196] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e197]:
+              - button "텍스트 리빌" [ref=e198] [cursor=pointer]
+            - paragraph [ref=e199]: 가려진 문장이 한 줄씩 위로 드러나요.
+            - generic [ref=e200]:
+              - generic [ref=e201]:
+                - generic [ref=e202]: 기본 효과
+                - generic [ref=e203]: 기본 등장
+              - generic [ref=e204]: 난이도 중급
+        - article [ref=e206]:
+          - button "이미지 마스크 리빌 미리보기 열기" [ref=e207] [cursor=pointer]:
+            - generic [ref=e209]:
+              - generic [ref=e210]: EXPERIMENT 05
+              - generic [ref=e211]: ↗
+            - generic [ref=e218]: MASK REVEAL / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e219]: ↗
+          - generic [ref=e220]:
+            - generic [ref=e221]:
+              - generic [ref=e222]: "05"
+              - generic [ref=e223]: Mask Reveal
+              - button "이미지 마스크 리빌 저장" [ref=e224] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e225]:
+              - button "이미지 마스크 리빌" [ref=e226] [cursor=pointer]
+            - paragraph [ref=e227]: 마스크가 열리며 안쪽의 이미지가 펼쳐져요.
+            - generic [ref=e228]:
+              - generic [ref=e229]:
+                - generic [ref=e230]: 기본 효과
+                - generic [ref=e231]: 스크롤 연동
+              - generic [ref=e232]: 난이도 중급
+        - article [ref=e234]:
+          - button "패럴랙스 미리보기 열기" [ref=e235] [cursor=pointer]:
+            - generic [ref=e237]:
+              - generic [ref=e238]: EXPERIMENT 06
+              - generic [ref=e239]: ↗
+            - generic [ref=e240]: LAYER 01 / 02 / 03
+            - generic [ref=e246]: PARALLAX / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e247]: ↗
+          - generic [ref=e248]:
+            - generic [ref=e249]:
+              - generic [ref=e250]: "06"
+              - generic [ref=e251]: Parallax
+              - button "패럴랙스 저장" [ref=e252] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e253]:
+              - button "패럴랙스" [ref=e254] [cursor=pointer]
+            - paragraph [ref=e255]: 레이어마다 다른 속도로 움직이며 깊이를 만들어요.
+            - generic [ref=e256]:
+              - generic [ref=e257]:
+                - generic [ref=e258]: 기본 효과
+                - generic [ref=e259]: 스크롤 연동
+              - generic [ref=e260]: 난이도 중급
+        - article [ref=e262]:
+          - button "스크롤 줌 미리보기 열기" [ref=e263] [cursor=pointer]:
+            - generic [ref=e265]:
+              - generic [ref=e266]: EXPERIMENT 07
+              - generic [ref=e267]: ↗
+            - generic [ref=e268]: Closer.
+            - generic [ref=e270]: SCROLL ZOOM / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e271]: ↗
+          - generic [ref=e272]:
+            - generic [ref=e273]:
+              - generic [ref=e274]: "07"
+              - generic [ref=e275]: Scroll Zoom
+              - button "스크롤 줌 저장" [ref=e276] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e277]:
+              - button "스크롤 줌" [ref=e278] [cursor=pointer]
+            - paragraph [ref=e279]: 스크롤할수록 콘텐츠가 점점 커지며 시선을 잡아요.
+            - generic [ref=e280]:
+              - generic [ref=e281]:
+                - generic [ref=e282]: 기본 효과
+                - generic [ref=e283]: 스크롤 연동
+              - generic [ref=e284]: 난이도 입문
+        - article [ref=e286]:
+          - button "화면 고정 스토리 미리보기 열기" [ref=e287] [cursor=pointer]:
+            - generic [ref=e289]:
+              - generic [ref=e290]: EXPERIMENT 08
+              - generic [ref=e291]: ↗
+            - generic [ref=e292]:
+              - generic [ref=e293]:
+                - generic [ref=e294]: STAY A WHILE
+                - text: A storyunfolds.
+              - generic [ref=e300]: ⌖
+            - generic [ref=e301]: PINNED STORY / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e302]: ↗
+          - generic [ref=e303]:
+            - generic [ref=e304]:
+              - generic [ref=e305]: "08"
+              - generic [ref=e306]: Pinned Story
+              - button "화면 고정 스토리 저장" [ref=e307] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e308]:
+              - button "화면 고정 스토리" [ref=e309] [cursor=pointer]
+            - paragraph [ref=e310]: 화면은 잠시 머무르고, 안의 이야기는 이어져요.
+            - generic [ref=e311]:
+              - generic [ref=e312]:
+                - generic [ref=e313]: 기본 효과
+                - generic [ref=e314]: 화면 고정
+              - generic [ref=e315]: 난이도 중급
+        - article [ref=e317]:
+          - button "가로 스크롤 미리보기 열기" [ref=e318] [cursor=pointer]:
+            - generic [ref=e320]:
+              - generic [ref=e321]: EXPERIMENT 09
+              - generic [ref=e322]: ↗
+            - generic [ref=e323]:
+              - generic [ref=e324]:
+                - generic [ref=e325]: COLLECTION
+                - text: 01 ↗
+              - generic [ref=e326]:
+                - generic [ref=e327]: COLLECTION
+                - text: 02 ↗
+              - generic [ref=e328]:
+                - generic [ref=e329]: COLLECTION
+                - text: 03 ↗
+            - generic [ref=e330]: HORIZONTAL SCROLL / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e331]: ↗
+          - generic [ref=e332]:
+            - generic [ref=e333]:
+              - generic [ref=e334]: "09"
+              - generic [ref=e335]: Horizontal Scroll
+              - button "가로 스크롤 저장" [ref=e336] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e337]:
+              - button "가로 스크롤" [ref=e338] [cursor=pointer]
+            - paragraph [ref=e339]: 세로 스크롤이 가로 방향의 장면 전환으로 바뀌어요.
+            - generic [ref=e340]:
+              - generic [ref=e341]:
+                - generic [ref=e342]: 기본 효과
+                - generic [ref=e343]: 화면 고정
+              - generic [ref=e344]: 난이도 고급
+        - article [ref=e346]:
+          - button "카드 쌓기 미리보기 열기" [ref=e347] [cursor=pointer]:
+            - generic [ref=e349]:
+              - generic [ref=e350]: EXPERIMENT 10
+              - generic [ref=e351]: ↗
+            - generic [ref=e352]:
+              - generic [ref=e353]: "01"
+              - generic [ref=e354]: "02"
+              - generic [ref=e355]: 03 ↗
+            - generic [ref=e356]: STACKING CARDS / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e357]: ↗
+          - generic [ref=e358]:
+            - generic [ref=e359]:
+              - generic [ref=e360]: "10"
+              - generic [ref=e361]: Stacking Cards
+              - button "카드 쌓기 저장" [ref=e362] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e363]:
+              - button "카드 쌓기" [ref=e364] [cursor=pointer]
+            - paragraph [ref=e365]: 다음 카드가 올라오며 이전 카드 위에 쌓여요.
+            - generic [ref=e366]:
+              - generic [ref=e367]:
+                - generic [ref=e368]: 기본 효과
+                - generic [ref=e369]: 화면 고정
+              - generic [ref=e370]: 난이도 고급
+        - article [ref=e372]:
+          - button "숫자 카운트 업 미리보기 열기" [ref=e373] [cursor=pointer]:
+            - generic [ref=e375]:
+              - generic [ref=e376]: EXPERIMENT 11
+              - generic [ref=e377]: ↗
+            - generic [ref=e378]:
+              - generic [ref=e379]: 120+
+              - generic [ref=e380]: SMALL STEPS. BIG IMPACT.
+            - generic [ref=e381]: COUNT UP / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e382]: ↗
+          - generic [ref=e383]:
+            - generic [ref=e384]:
+              - generic [ref=e385]: "11"
+              - generic [ref=e386]: Count Up
+              - button "숫자 카운트 업 저장" [ref=e387] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e388]:
+              - button "숫자 카운트 업" [ref=e389] [cursor=pointer]
+            - paragraph [ref=e390]: 숫자가 0부터 목표 값까지 올라가며 성과를 강조해요.
+            - generic [ref=e391]:
+              - generic [ref=e392]:
+                - generic [ref=e393]: 기본 효과
+                - generic [ref=e394]: 기본 등장
+              - generic [ref=e395]: 난이도 입문
+        - article [ref=e397]:
+          - button "스크롤 진행 표시 미리보기 열기" [ref=e398] [cursor=pointer]:
+            - generic [ref=e400]:
+              - generic [ref=e401]: EXPERIMENT 12
+              - generic [ref=e402]: ↗
+            - generic [ref=e403]:
+              - generic [ref=e404]: Keep going.
+              - generic [ref=e405]: "01"
+              - generic [ref=e408]: "02"
+              - generic [ref=e411]: "03"
+            - generic [ref=e414]: SCROLL PROGRESS / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e415]: ↗
+          - generic [ref=e416]:
+            - generic [ref=e417]:
+              - generic [ref=e418]: "12"
+              - generic [ref=e419]: Scroll Progress
+              - button "스크롤 진행 표시 저장" [ref=e420] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e421]:
+              - button "스크롤 진행 표시" [ref=e422] [cursor=pointer]
+            - paragraph [ref=e423]: 페이지를 얼마나 읽었는지 막대의 길이로 보여줘요.
+            - generic [ref=e424]:
+              - generic [ref=e425]:
+                - generic [ref=e426]: 기본 효과
+                - generic [ref=e427]: 스크롤 연동
+              - generic [ref=e428]: 난이도 입문
+        - article [ref=e430]:
+          - button "풀스크린 확장 미리보기 열기" [ref=e431] [cursor=pointer]:
+            - generic [ref=e433]:
+              - generic [ref=e434]: EXPERIMENT 13
+              - generic [ref=e435]: ↗
+            - generic [ref=e436]:
+              - generic [ref=e438]: OPENYOUR VIEW.
+              - generic [ref=e439]: ↗
+            - generic [ref=e440]: ✳ CREATIVE COMBINATION
+            - generic [ref=e441]: EXPANDING HERO / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e442]: ↗
+          - generic [ref=e443]:
+            - generic [ref=e444]:
+              - generic [ref=e445]: "13"
+              - generic [ref=e446]: Expanding Hero
+              - button "풀스크린 확장 저장" [ref=e447] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e448]:
+              - button "풀스크린 확장" [ref=e449] [cursor=pointer]
+            - paragraph [ref=e450]: 작은 풍경이 화면 전체로 펼쳐지고 메시지가 나타나요.
+            - generic [ref=e451]:
+              - generic [ref=e452]:
+                - generic [ref=e453]: 심화 활용
+                - generic [ref=e454]: 화면 고정
+              - generic [ref=e455]: 난이도 중급
+        - article [ref=e457]:
+          - button "고정형 제품 스토리 미리보기 열기" [ref=e458] [cursor=pointer]:
+            - generic [ref=e460]:
+              - generic [ref=e461]: EXPERIMENT 14
+              - generic [ref=e462]: ↗
+            - generic [ref=e463]:
+              - generic [ref=e465]:
+                - text: MORI
+                - generic [ref=e466]: DAILY RITUAL
+              - generic [ref=e467]: 01 — 02 — 03
+            - generic [ref=e468]: ✳ CREATIVE COMBINATION
+            - generic [ref=e469]: PRODUCT STORYTELLING / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e470]: ↗
+          - generic [ref=e471]:
+            - generic [ref=e472]:
+              - generic [ref=e473]: "14"
+              - generic [ref=e474]: Product Storytelling
+              - button "고정형 제품 스토리 저장" [ref=e475] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e476]:
+              - button "고정형 제품 스토리" [ref=e477] [cursor=pointer]
+            - paragraph [ref=e478]: 제품을 중심으로 배경과 문구가 세 장면으로 바뀌어요.
+            - generic [ref=e479]:
+              - generic [ref=e480]:
+                - generic [ref=e481]: 심화 활용
+                - generic [ref=e482]: 화면 고정
+              - generic [ref=e483]: 난이도 고급
+        - article [ref=e485]:
+          - button "텍스트 하이라이트 미리보기 열기" [ref=e486] [cursor=pointer]:
+            - generic [ref=e488]:
+              - generic [ref=e489]: EXPERIMENT 15
+              - generic [ref=e490]: ↗
+            - generic [ref=e491]:
+              - generic [ref=e492]: Small things.Lasting meaning.
+              - generic [ref=e493]: READ AT YOUR OWN PACE
+            - generic [ref=e494]: ✳ CREATIVE COMBINATION
+            - generic [ref=e495]: READING HIGHLIGHT / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e496]: ↗
+          - generic [ref=e497]:
+            - generic [ref=e498]:
+              - generic [ref=e499]: "15"
+              - generic [ref=e500]: Reading Highlight
+              - button "텍스트 하이라이트 저장" [ref=e501] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e502]:
+              - button "텍스트 하이라이트" [ref=e503] [cursor=pointer]
+            - paragraph [ref=e504]: 문장의 단어를 하나씩 밝혀 메시지를 읽게 만들어요.
+            - generic [ref=e505]:
+              - generic [ref=e506]:
+                - generic [ref=e507]: 심화 활용
+                - generic [ref=e508]: 화면 고정
+              - generic [ref=e509]: 난이도 중급
+        - article [ref=e511]:
+          - button "복합 가로 스크롤 미리보기 열기" [ref=e512] [cursor=pointer]:
+            - generic [ref=e514]:
+              - generic [ref=e515]: EXPERIMENT 16
+              - generic [ref=e516]: ↗
+            - generic [ref=e517]:
+              - generic [ref=e518]:
+                - text: "01"
+                - generic [ref=e519]: Discover.
+              - generic [ref=e520]:
+                - text: "02"
+                - generic [ref=e521]: Connect.
+              - generic [ref=e522]: →
+            - generic [ref=e523]: ✳ CREATIVE COMBINATION
+            - generic [ref=e524]: HORIZONTAL STORY / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e525]: ↗
+          - generic [ref=e526]:
+            - generic [ref=e527]:
+              - generic [ref=e528]: "16"
+              - generic [ref=e529]: Horizontal Story
+              - button "복합 가로 스크롤 저장" [ref=e530] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e531]:
+              - button "복합 가로 스크롤" [ref=e532] [cursor=pointer]
+            - paragraph [ref=e533]: 가로 장면 전환에 제목·도형의 개별 움직임을 더해요.
+            - generic [ref=e534]:
+              - generic [ref=e535]:
+                - generic [ref=e536]: 심화 활용
+                - generic [ref=e537]: 화면 고정
+              - generic [ref=e538]: 난이도 고급
+        - article [ref=e540]:
+          - button "이미지 시퀀스 미리보기 열기" [ref=e541] [cursor=pointer]:
+            - generic [ref=e543]:
+              - generic [ref=e544]: EXPERIMENT 17
+              - generic [ref=e545]: ↗
+            - generic [ref=e546]:
+              - generic [ref=e547]: MORI
+              - generic [ref=e548]: FRAME 024 / 048
+              - generic [ref=e549]: ↻
+            - generic [ref=e550]: ✳ CREATIVE COMBINATION
+            - generic [ref=e551]: CANVAS IMAGE SEQUENCE / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e552]: ↗
+          - generic [ref=e553]:
+            - generic [ref=e554]:
+              - generic [ref=e555]: "17"
+              - generic [ref=e556]: Canvas Image Sequence
+              - button "이미지 시퀀스 저장" [ref=e557] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e558]:
+              - button "이미지 시퀀스" [ref=e559] [cursor=pointer]
+            - paragraph [ref=e560]: 48장의 이미지 프레임을 스크롤로 넘겨 제품을 회전시켜요.
+            - generic [ref=e561]:
+              - generic [ref=e562]:
+                - generic [ref=e563]: 심화 활용
+                - generic [ref=e564]: 화면 고정
+              - generic [ref=e565]: 난이도 고급
+        - article [ref=e567]:
+          - button "SVG 선 그리기 미리보기 열기" [ref=e568] [cursor=pointer]:
+            - generic [ref=e570]:
+              - generic [ref=e571]: EXPERIMENT 18
+              - generic [ref=e572]: ↗
+            - generic [ref=e573]: IDEA → PROCESS → EXPERIENCE
+            - generic [ref=e580]: ✳ CREATIVE COMBINATION
+            - generic [ref=e581]: DRAW THE JOURNEY / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e582]: ↗
+          - generic [ref=e583]:
+            - generic [ref=e584]:
+              - generic [ref=e585]: "18"
+              - generic [ref=e586]: Draw the Journey
+              - button "SVG 선 그리기 저장" [ref=e587] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e588]:
+              - button "SVG 선 그리기" [ref=e589] [cursor=pointer]
+            - paragraph [ref=e590]: 선을 따라 아이콘과 설명이 순서대로 나타나요.
+            - generic [ref=e591]:
+              - generic [ref=e592]:
+                - generic [ref=e593]: 심화 활용
+                - generic [ref=e594]: 스크롤 연동
+              - generic [ref=e595]: 난이도 중급
+        - article [ref=e597]:
+          - button "레이아웃 변신 미리보기 열기" [ref=e598] [cursor=pointer]:
+            - generic [ref=e600]:
+              - generic [ref=e601]: EXPERIMENT 19
+              - generic [ref=e602]: ↗
+            - generic [ref=e603]:
+              - generic [ref=e605]: ↗
+              - generic [ref=e606]: A newarrangement.
+            - generic [ref=e607]: ✳ CREATIVE COMBINATION
+            - generic [ref=e608]: SCROLL FLIP LAYOUT / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e609]: ↗
+          - generic [ref=e610]:
+            - generic [ref=e611]:
+              - generic [ref=e612]: "19"
+              - generic [ref=e613]: Scroll Flip Layout
+              - button "레이아웃 변신 저장" [ref=e614] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e615]:
+              - button "레이아웃 변신" [ref=e616] [cursor=pointer]
+            - paragraph [ref=e617]: 작은 썸네일이 다른 레이아웃의 대표 이미지로 이어져요.
+            - generic [ref=e618]:
+              - generic [ref=e619]:
+                - generic [ref=e620]: 심화 활용
+                - generic [ref=e621]: 화면 고정
+              - generic [ref=e622]: 난이도 고급
+        - article [ref=e624]:
+          - button "3D 카드 공간 이동 미리보기 열기" [ref=e625] [cursor=pointer]:
+            - generic [ref=e627]:
+              - generic [ref=e628]: EXPERIMENT 20
+              - generic [ref=e629]: ↗
+            - generic [ref=e630]:
+              - generic [ref=e631]: "01"
+              - generic [ref=e632]: "02"
+              - generic [ref=e633]: "03"
+            - generic [ref=e634]: ✳ CREATIVE COMBINATION
+            - generic [ref=e635]: CARDS IN DEPTH / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e636]: ↗
+          - generic [ref=e637]:
+            - generic [ref=e638]:
+              - generic [ref=e639]: "20"
+              - generic [ref=e640]: Cards in Depth
+              - button "3D 카드 공간 이동 저장" [ref=e641] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e642]:
+              - button "3D 카드 공간 이동" [ref=e643] [cursor=pointer]
+            - paragraph [ref=e644]: 카드가 깊은 공간에서 앞으로 다가오며 정렬돼요.
+            - generic [ref=e645]:
+              - generic [ref=e646]:
+                - generic [ref=e647]: 심화 활용
+                - generic [ref=e648]: 화면 고정
+              - generic [ref=e649]: 난이도 고급
+        - article [ref=e651]:
+          - button "스크롤 속도 반응 미리보기 열기" [ref=e652] [cursor=pointer]:
+            - generic [ref=e654]:
+              - generic [ref=e655]: EXPERIMENT 21
+              - generic [ref=e656]: ↗
+            - generic [ref=e657]:
+              - generic [ref=e658]: ≋
+              - generic [ref=e659]: Inmotion.
+              - generic [ref=e660]: FAST → SLOW → STILL
+            - generic [ref=e661]: ✳ REAL-WORLD MOTION
+            - generic [ref=e662]: VELOCITY SKEW / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e663]: ↗
+          - generic [ref=e664]:
+            - generic [ref=e665]:
+              - generic [ref=e666]: "21"
+              - generic [ref=e667]: Velocity Skew
+              - button "스크롤 속도 반응 저장" [ref=e668] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e669]:
+              - button "스크롤 속도 반응" [ref=e670] [cursor=pointer]
+            - paragraph [ref=e671]: 빠르게 스크롤하면 이미지가 기울고, 멈추면 복원돼요.
+            - generic [ref=e672]:
+              - generic [ref=e673]:
+                - generic [ref=e674]: 실무 응용
+                - generic [ref=e675]: 스크롤 연동
+              - generic [ref=e676]: 난이도 고급
+        - article [ref=e678]:
+          - button "방향 반응 마퀴 미리보기 열기" [ref=e679] [cursor=pointer]:
+            - generic [ref=e681]:
+              - generic [ref=e682]: EXPERIMENT 22
+              - generic [ref=e683]: ↗
+            - generic [ref=e684]:
+              - generic [ref=e685]: KEEP GOING ✳
+              - generic [ref=e686]: KEEP GOING ✳
+              - generic [ref=e687]: ← →
+            - generic [ref=e688]: ✳ REAL-WORLD MOTION
+            - generic [ref=e689]: DIRECTIONAL MARQUEE / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e690]: ↗
+          - generic [ref=e691]:
+            - generic [ref=e692]:
+              - generic [ref=e693]: "22"
+              - generic [ref=e694]: Directional Marquee
+              - button "방향 반응 마퀴 저장" [ref=e695] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e696]:
+              - button "방향 반응 마퀴" [ref=e697] [cursor=pointer]
+            - paragraph [ref=e698]: 흐르는 글자가 스크롤 방향과 속도에 반응해요.
+            - generic [ref=e699]:
+              - generic [ref=e700]:
+                - generic [ref=e701]: 실무 응용
+                - generic [ref=e702]: 스크롤 연동
+              - generic [ref=e703]: 난이도 고급
+        - article [ref=e705]:
+          - button "원형 갤러리 미리보기 열기" [ref=e706] [cursor=pointer]:
+            - generic [ref=e708]:
+              - generic [ref=e709]: EXPERIMENT 23
+              - generic [ref=e710]: ↗
+            - generic [ref=e711]:
+              - generic [ref=e712]:
+                - generic [ref=e713]: "01"
+                - generic [ref=e714]: "02"
+                - generic [ref=e715]: "03"
+                - generic [ref=e716]: "04"
+              - generic [ref=e717]: ↻
+            - generic [ref=e718]: ✳ REAL-WORLD MOTION
+            - generic [ref=e719]: CIRCULAR GALLERY / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e720]: ↗
+          - generic [ref=e721]:
+            - generic [ref=e722]:
+              - generic [ref=e723]: "23"
+              - generic [ref=e724]: Circular Gallery
+              - button "원형 갤러리 저장" [ref=e725] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e726]:
+              - button "원형 갤러리" [ref=e727] [cursor=pointer]
+            - paragraph [ref=e728]: 카드들이 원을 따라 회전하며 컬렉션을 보여줘요.
+            - generic [ref=e729]:
+              - generic [ref=e730]:
+                - generic [ref=e731]: 실무 응용
+                - generic [ref=e732]: 화면 고정
+              - generic [ref=e733]: 난이도 고급
+        - article [ref=e735]:
+          - button "곡선 경로 이동 미리보기 열기" [ref=e736] [cursor=pointer]:
+            - generic [ref=e738]:
+              - generic [ref=e739]: EXPERIMENT 24
+              - generic [ref=e740]: ↗
+            - generic [ref=e747]: ✳ REAL-WORLD MOTION
+            - generic [ref=e748]: MOTION ALONG A PATH / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e749]: ↗
+          - generic [ref=e750]:
+            - generic [ref=e751]:
+              - generic [ref=e752]: "24"
+              - generic [ref=e753]: Motion Along a Path
+              - button "곡선 경로 이동 저장" [ref=e754] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e755]:
+              - button "곡선 경로 이동" [ref=e756] [cursor=pointer]
+            - paragraph [ref=e757]: 아이콘이 곡선을 따라 이동하며 진행 방향으로 회전해요.
+            - generic [ref=e758]:
+              - generic [ref=e759]:
+                - generic [ref=e760]: 실무 응용
+                - generic [ref=e761]: 화면 고정
+              - generic [ref=e762]: 난이도 고급
+        - article [ref=e764]:
+          - button "SVG 모핑 미리보기 열기" [ref=e765] [cursor=pointer]:
+            - generic [ref=e767]:
+              - generic [ref=e768]: EXPERIMENT 25
+              - generic [ref=e769]: ↗
+            - generic [ref=e770]:
+              - generic [ref=e772]: →
+              - generic [ref=e774]: →
+              - generic [ref=e775]: ✳
+            - generic [ref=e776]: ✳ REAL-WORLD MOTION
+            - generic [ref=e777]: SHAPE MORPHING / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e778]: ↗
+          - generic [ref=e779]:
+            - generic [ref=e780]:
+              - generic [ref=e781]: "25"
+              - generic [ref=e782]: Shape Morphing
+              - button "SVG 모핑 저장" [ref=e783] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e784]:
+              - button "SVG 모핑" [ref=e785] [cursor=pointer]
+            - paragraph [ref=e786]: 원이 나뭇잎으로, 나뭇잎이 새로운 심벌로 변해요.
+            - generic [ref=e787]:
+              - generic [ref=e788]:
+                - generic [ref=e789]: 실무 응용
+                - generic [ref=e790]: 화면 고정
+              - generic [ref=e791]: 난이도 고급
+        - article [ref=e793]:
+          - button "글자 분해·재조립 미리보기 열기" [ref=e794] [cursor=pointer]:
+            - generic [ref=e796]:
+              - generic [ref=e797]: EXPERIMENT 26
+              - generic [ref=e798]: ↗
+            - generic [ref=e799]:
+              - generic [ref=e800]: M
+              - generic [ref=e801]: A
+              - generic [ref=e802]: K
+              - generic [ref=e803]: E
+              - generic [ref=e804]: MAKE IT.
+            - generic [ref=e805]: ✳ REAL-WORLD MOTION
+            - generic [ref=e806]: SCATTER & ASSEMBLE / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e807]: ↗
+          - generic [ref=e808]:
+            - generic [ref=e809]:
+              - generic [ref=e810]: "26"
+              - generic [ref=e811]: Scatter & Assemble
+              - button "글자 분해·재조립 저장" [ref=e812] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e813]:
+              - button "글자 분해·재조립" [ref=e814] [cursor=pointer]
+            - paragraph [ref=e815]: 서로 다른 위치의 글자들이 모여 하나의 문장을 만들어요.
+            - generic [ref=e816]:
+              - generic [ref=e817]:
+                - generic [ref=e818]: 실무 응용
+                - generic [ref=e819]: 화면 고정
+              - generic [ref=e820]: 난이도 중급
+        - article [ref=e822]:
+          - button "비포·애프터 비교 미리보기 열기" [ref=e823] [cursor=pointer]:
+            - generic [ref=e825]:
+              - generic [ref=e826]: EXPERIMENT 27
+              - generic [ref=e827]: ↗
+            - generic [ref=e829]:
+              - generic [ref=e830]: BEFORE
+              - generic [ref=e831]: AFTER
+              - generic [ref=e832]: ↔
+            - generic [ref=e833]: ✳ REAL-WORLD MOTION
+            - generic [ref=e834]: BEFORE & AFTER / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e835]: ↗
+          - generic [ref=e836]:
+            - generic [ref=e837]:
+              - generic [ref=e838]: "27"
+              - generic [ref=e839]: Before & After
+              - button "비포·애프터 비교 저장" [ref=e840] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e841]:
+              - button "비포·애프터 비교" [ref=e842] [cursor=pointer]
+            - paragraph [ref=e843]: 경계선을 움직이며 같은 공간의 두 스타일을 비교해요.
+            - generic [ref=e844]:
+              - generic [ref=e845]:
+                - generic [ref=e846]: 실무 응용
+                - generic [ref=e847]: 화면 고정
+              - generic [ref=e848]: 난이도 중급
+        - article [ref=e850]:
+          - button "스크롤 아코디언 미리보기 열기" [ref=e851] [cursor=pointer]:
+            - generic [ref=e853]:
+              - generic [ref=e854]: EXPERIMENT 28
+              - generic [ref=e855]: ↗
+            - generic [ref=e857]:
+              - generic [ref=e858]: 01 — Discover
+              - generic [ref=e859]:
+                - text: 02 — Connect
+                - generic [ref=e860]: A little more detail.
+              - generic [ref=e861]: 03 — Create
+            - generic [ref=e863]: ✳ REAL-WORLD MOTION
+            - generic [ref=e864]: SCROLL ACCORDION / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e865]: ↗
+          - generic [ref=e866]:
+            - generic [ref=e867]:
+              - generic [ref=e868]: "28"
+              - generic [ref=e869]: Scroll Accordion
+              - button "스크롤 아코디언 저장" [ref=e870] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e871]:
+              - button "스크롤 아코디언" [ref=e872] [cursor=pointer]
+            - paragraph [ref=e873]: 설명이 순서대로 펼쳐지고 옆의 대표 비주얼도 바뀌어요.
+            - generic [ref=e874]:
+              - generic [ref=e875]:
+                - generic [ref=e876]: 실무 응용
+                - generic [ref=e877]: 화면 고정
+              - generic [ref=e878]: 난이도 중급
+        - article [ref=e880]:
+          - button "커튼형 장면 전환 미리보기 열기" [ref=e881] [cursor=pointer]:
+            - generic [ref=e883]:
+              - generic [ref=e884]: EXPERIMENT 29
+              - generic [ref=e885]: ↗
+            - generic [ref=e886]:
+              - generic [ref=e887]: OPEN
+              - generic [ref=e888]: THE VIEW
+              - generic [ref=e889]: ← →
+            - generic [ref=e890]: ✳ REAL-WORLD MOTION
+            - generic [ref=e891]: OPENING CURTAINS / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e892]: ↗
+          - generic [ref=e893]:
+            - generic [ref=e894]:
+              - generic [ref=e895]: "29"
+              - generic [ref=e896]: Opening Curtains
+              - button "커튼형 장면 전환 저장" [ref=e897] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e898]:
+              - button "커튼형 장면 전환" [ref=e899] [cursor=pointer]
+            - paragraph [ref=e900]: 화면이 양옆으로 열리며 다음 장면을 드러내요.
+            - generic [ref=e901]:
+              - generic [ref=e902]:
+                - generic [ref=e903]: 실무 응용
+                - generic [ref=e904]: 화면 고정
+              - generic [ref=e905]: 난이도 중급
+        - article [ref=e907]:
+          - button "양방향 갤러리 미리보기 열기" [ref=e908] [cursor=pointer]:
+            - generic [ref=e910]:
+              - generic [ref=e911]: EXPERIMENT 30
+              - generic [ref=e912]: ↗
+            - generic [ref=e913]:
+              - generic [ref=e914]: ↑
+              - generic [ref=e918]: ↓
+              - generic [ref=e922]: ↑
+            - generic [ref=e926]: ✳ REAL-WORLD MOTION
+            - generic [ref=e927]: OPPOSING COLUMNS / SCROLL EXPLORATION
+            - generic [aria-hidden] [ref=e928]: ↗
+          - generic [ref=e929]:
+            - generic [ref=e930]:
+              - generic [ref=e931]: "30"
+              - generic [ref=e932]: Opposing Columns
+              - button "양방향 갤러리 저장" [ref=e933] [cursor=pointer]: ♡
+            - heading [level=3] [ref=e934]:
+              - button "양방향 갤러리" [ref=e935] [cursor=pointer]
+            - paragraph [ref=e936]: 여러 열의 이미지가 서로 다른 방향과 속도로 움직여요.
+            - generic [ref=e937]:
+              - generic [ref=e938]:
+                - generic [ref=e939]: 실무 응용
+                - generic [ref=e940]: 화면 고정
+              - generic [ref=e941]: 난이도 중급
+    - region "세 가지만 알면 더 잘 보일 거예요." [ref=e943]:
+      - generic [ref=e944]:
+        - paragraph [ref=e945]: BEFORE YOU START
+        - heading "세 가지만 알면 더 잘 보일 거예요." [level=2] [ref=e946]: 세 가지만 알면더 잘 보일 거예요.
+        - link "ScrollTrigger 공식 가이드 ↗" [ref=e947] [cursor=pointer]:
+          - /url: https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+      - generic [ref=e948]:
+        - generic [ref=e949]: ↧
+        - code [ref=e950]: start
+        - heading "언제 시작할까요?" [level=3] [ref=e951]
+        - paragraph [ref=e952]:
+          - code [ref=e953]: "\"top 80%\""
+          - text: 는 요소의 위쪽이 화면 높이 80% 지점에 닿을 때 시작한다는 뜻이에요.
+      - generic [ref=e954]:
+        - generic [ref=e955]: ↕
+        - code [ref=e956]: scrub
+        - heading "스크롤을 따라 움직여요." [level=3] [ref=e957]
+        - paragraph [ref=e958]:
+          - code [ref=e959]: "scrub: 1"
+          - text: 은 스크롤 위치와 애니메이션 진행률을 연결하고, 약 1초 동안 부드럽게 따라오게 해요.
+      - generic [ref=e960]:
+        - generic [ref=e961]: ⌖
+        - code [ref=e962]: pin
+        - heading "한 장면에 머물러요." [level=3] [ref=e963]
+        - paragraph [ref=e964]:
+          - code [ref=e965]: "pin: true"
+          - text: 는 지정한 구간에서 화면을 고정해요. 고정한 요소 안의 콘텐츠를 움직여보세요.
+    - region "마음에 드는 움직임을, 내 CodePen으로." [ref=e966]:
+      - generic [ref=e967]:
+        - paragraph [ref=e968]: YOUR NEXT STEP
+        - heading "마음에 드는 움직임을, 내 CodePen으로." [level=2] [ref=e969]: 마음에 드는 움직임을,내 CodePen으로.
+        - paragraph [ref=e970]: 별도 빌드 없이 HTML · CSS · JS만으로 시작하세요.
+      - list [ref=e971]:
+        - listitem [ref=e972]:
+          - generic [ref=e973]: "01"
+          - generic [ref=e974]:
+            - heading "예제를 열고 직접 스크롤해요." [level=3] [ref=e975]
+            - paragraph [ref=e976]: 효과 설명과 핵심 옵션을 함께 확인하세요.
+        - listitem [ref=e977]:
+          - generic [ref=e978]: "02"
+          - generic [ref=e979]:
+            - heading "‘CodePen에서 열기’를 눌러요." [level=3] [ref=e980]
+            - paragraph [ref=e981]: 세 패널과 GSAP 라이브러리가 설정된 새 편집기가 열려요.
+        - listitem [ref=e982]:
+          - generic [ref=e983]: "03"
+          - generic [ref=e984]:
+            - heading "내 디자인으로 바꿔보세요." [level=3] [ref=e985]
+            - paragraph [ref=e986]: 문구, 색상, 이동 거리를 수정하며 차이를 관찰해요.
+      - group [ref=e987]:
+        - generic "직접 복사해서 옮기고 싶다면 +" [ref=e988] [cursor=pointer]:
+          - text: 직접 복사해서 옮기고 싶다면
+          - generic [ref=e989]: +
+  - contentinfo [ref=e990]:
+    - link "scroll lab ." [ref=e991] [cursor=pointer]:
+      - /url: "#"
+      - text: scroll
+      - generic [ref=e992]: lab
+      - text: .
+    - paragraph [ref=e993]: 보고, 스크롤하고, 만들어보세요.
+    - generic [ref=e994]: A small library for big ideas. © 2026
+  - status

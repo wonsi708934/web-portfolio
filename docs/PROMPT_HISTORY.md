@@ -116,3 +116,42 @@
 - 7번 구현 요청 결과 갱신 (2026-11-29 00:18:09 KST): 최신 프로필(11/28)을 반응형 HTML/CSS로 구현하고 jQuery·GSAP·ScrollTrigger로 접속 페이드 업 및 스크롤 줄 단위 텍스트 리빌을 적용함. Figma 원본 자격증 배지와 기술 아이콘을 로컬 자산으로 추가함. 1920px 화면을 시안과 대조하고 320·390·768·1440px 가로 넘침 없음, 이미지 8개 정상 로딩, 텍스트 리빌 시작·종료 및 동작 줄이기 설정(트리거 0개, 숨은 텍스트 없음), JS 문법 검사와 브라우저 콘솔 오류 0개를 확인함.
 - 7번 최종 수정 파일: `index.html`, `styles.css`, `script.js`, `assets/acp-photoshop.png`, `assets/acp-illustrator.png`, `assets/acp-visual-design.png`, `assets/figma.svg`, `assets/html5.svg`, `assets/css3.svg`, `assets/portrait.png`(원본 확인용), `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
 - 7번 최종 작업 상태: 완료
+
+### 9. Figma 정밀 구현 및 레퍼런스 애니메이션 반영
+
+- 작업 일시: 2026-11-29 11:09:08 KST
+- 원문:
+
+  > HTML, CSS, JavaScript, jQuery, GSAP 및 ScrollTrigger를 활용해서 Figma 페이지 안에 있는 프레임을 웹사이트로 구현해줘.
+  >
+  > **디자인 구현 조건**
+  > - 기존 Figma 디자인의 레이아웃, 그리드, 여백, 색상, 이미지, 타이포그래피를 최대한 정확하게 유지해줘.
+  > - 프레임 순서에 맞춰 페이지의 섹션을 구성해줘.
+  > - 반응형 웹으로 구현해줘.
+  >
+  > **애니메이션 구현 조건**
+  > - Figma 프레임 옆에 작성된 애니메이션 명세를 참고해서 각 섹션과 요소에 해당 효과를 적용해줘.
+  > - (접속)은 페이지 최초 로딩 시 실행해줘.
+  > - (스크롤)은 ScrollTrigger를 활용해 실행해줘.
+  > - 아래 레퍼런스 사이트의 동일한 애니메이션 효과를 참고해서 구현해줘.
+  >
+  > https://khjsbs324.github.io/scroll-animation-lab/
+  >
+  > - 전체적으로 부드럽고 자연스러운 애니메이션을 적용해줘.
+  > - 애니메이션 명세용 텍스트는 실제 웹 화면에 표시하지 마.
+  > - prefers-reduced-motion 설정을 지원해줘.
+  >
+  > **코드 작성 조건**
+  > - HTML, CSS, JavaScript 파일을 분리해줘.
+  > - 유지보수가 쉽도록 시맨틱 태그와 명확한 클래스명을 사용해줘.
+  > - 불필요하거나 중복되는 코드는 최소화해줘.
+  > - 구현 후 레이아웃과 애니메이션의 정상 작동 여부를 확인해줘.
+
+- 수행 결과: Figma 최신 상태 및 레퍼런스를 확인하고 기존 구현을 보완 중.
+- 수정 파일: 확인 중
+- 작업 상태: 진행 중
+
+- 결과 갱신 (2026-11-29 11:28:35 KST): Figma 페이지를 재확인하여 시안2에 추가된 목업 3개와 엔딩 프레임을 구현함. 히어로→소개→작업물→엔딩 순서, 원본 이미지 8개 추가, 이미지주소.md의 배경·인물 사진 주소 유지. 레퍼런스의 페이드 업(y:60, 1초), 줄 마스크 리빌(yPercent:110, 1.1초, stagger:0.15), 레이어별 패럴랙스 및 단어별 색상 하이라이트를 반영함. 명세가 별도로 없는 가로 목업은 데스크톱 스크롤 이동 및 모바일 직접 넘김으로 구현함. 엔딩 하이라이트는 데스크톱에서 고정된 구간으로, 모바일에서는 일반 스크롤 구간으로 구현함.
+- 검증 결과: 320·390·768·1050·1051·1440·1920px에서 가로 넘침 없음. 이미지 16개 정상 로딩, 목업 마지막 카드 도달, 텍스트 리빌 종료, 패럴랙스 5개 이동 거리 및 마지막 단어까지 검정 하이라이트 완료, 키보드 탐색을 확인함. 동작 줄이기 변경 시 트리거 0개, 모든 변형 복원, 목업 세로 배치를 확인함. 애니메이션 명세 텍스트가 웹 화면에 없음을 확인함. JavaScript 문법 및 git diff --check 통과, 검증 중 브라우저 JavaScript 오류 0개.
+- 최종 수정 파일: `index.html`, `styles.css`, `script.js`, `assets/mockup-desktop.png`, `assets/mockup-monitor.png`, `assets/mockup-mobile.png`, `assets/organic-1.png`, `assets/organic-2.png`, `assets/organic-3.png`, `assets/organic-4.png`, `assets/organic-5.png`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 최종 작업 상태: 완료
