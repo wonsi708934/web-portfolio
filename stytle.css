@@ -1,0 +1,121 @@
+﻿:root {
+  color-scheme: light;
+  --page: #eef3ec;
+  --ink: #203f4b;
+  --teal: #437f7c;
+  --mint: #a5c5b7;
+  --font-body: "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --font-latin: "Inter", var(--font-body);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 280px; background: var(--page); color: var(--ink); font-family: var(--font-body); }
+img { display: block; }
+h1, h2, h3, p { margin: 0; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.cover, .intro, .profile, .works, .footer { position: relative; width: 100%; overflow: hidden; }
+.cover { height: 950px; background: url("./assets/sand.png") center / cover no-repeat; }
+.cover__art { position: absolute; top: -47px; left: 0; width: 100%; height: 1081px; object-fit: cover; }
+.intro { aspect-ratio: 1930 / 1009; }
+.intro__art { position: absolute; top: -0.02%; left: 0; width: 100%; height: 106.91%; }
+.profile { height: 950px; }
+.profile__inner, .works__inner { width: min(1440px, calc(100% - 48px)); margin: 0 auto; }
+.profile h2, .works h2 { font-family: var(--font-latin); font-size: 64px; line-height: 77px; font-weight: 700; }
+.profile h2 { padding-top: 70px; }
+.profile__layout { display: grid; grid-template-columns: 344px 1084px; gap: 73px; margin-top: 33px; }
+.portrait-card { height: 660px; padding: 24px 28px; border-radius: 24px; background: #fff; overflow: hidden; }
+.portrait-card__photo { width: 296px; height: 400px; margin-left: -4px; object-fit: cover; }
+.portrait-card h3 { margin-top: 34px; font-size: 32px; line-height: 46px; white-space: nowrap; }
+.portrait-card__role { margin-top: 21px; color: var(--teal); font-family: var(--font-latin); font-size: 18px; font-weight: 500; line-height: 22px; }
+.portrait-card__detail { margin-top: 21px; color: #666; font-size: 18px; line-height: 28px; letter-spacing: -0.18px; }
+.portrait-card__detail + .portrait-card__detail { margin-top: 7px; }
+.profile__details { position: relative; margin-top: 41px; height: 621px; }
+.about-card, .training-card, .skills-card { border-radius: 24px; overflow: hidden; }
+.about-card { width: 1084px; height: 208px; padding: 22px 29px; background: var(--teal); color: #fff; }
+.about-card p { font-size: 32px; font-weight: 700; line-height: 66px; letter-spacing: -0.64px; }
+.training-cards { display: grid; gap: 17px; position: absolute; top: 289px; left: 0; }
+.training-card { width: 423px; height: 150px; padding: 24px 28px; background: var(--mint); }
+.training-card h3 { font-family: var(--font-latin); font-size: 24px; line-height: 29px; }
+.training-card p { margin: 17px 0 0 12px; color: #666; font-size: 18px; line-height: 28px; letter-spacing: -0.18px; }
+.skills-card { position: absolute; top: 289px; left: 478px; width: 602px; height: 332px; padding: 28px; background: #fff; }
+.skills-card h3 { color: var(--teal); font-family: var(--font-latin); font-size: 25px; line-height: 30px; }
+.skills-card__badges, .skills-card__tools { display: flex; align-items: center; gap: 12px; }
+.skills-card__badges { margin-top: 66px; }
+.skills-card__badges > img, .skills-card__visual-badge, .tool { width: 40px; height: 40px; flex: 0 0 40px; }
+.skills-card__tools > img { flex: 0 0 40px; }
+.skills-card__badges > img { object-fit: cover; }
+.skills-card__visual-badge { display: block; overflow: hidden; }
+.skills-card__visual-badge img { width: 149.44%; height: 119.27%; max-width: none; margin-top: -4.024px; margin-left: -9.832px; }
+.skills-card__tools { margin-top: 59px; }
+.tool { display: grid; place-items: center; border-radius: 7px; font-family: var(--font-latin); font-size: 20px; font-weight: 600; }
+.tool--ps { background: #001e36; color: #31a8ff; }
+.tool--ai { background: #300; color: #ff9a00; }
+.tool--id { background: #49021f; color: #f36; }
+.tool--js { background: #f7df1e; color: #171717; }
+.tool--figma { position: relative; display: block; }
+.tool--figma img { position: absolute; top: 0; left: 8.5px; }
+.works { height: 950px; }
+.works h2 { padding-top: 4px; }
+.works__description { margin-top: 7px; color: var(--teal); font-size: 24px; line-height: 35px; }
+.works__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 50px; }
+.project-card { height: 690px; padding: 24px; border-radius: 24px; background: #fff; overflow: hidden; }
+.project-card > img { width: 100%; height: 430px; object-fit: cover; }
+.project-card__index { margin-top: 36px; color: var(--teal); font-family: var(--font-latin); font-size: 18px; font-weight: 700; line-height: 22px; }
+.project-card h3 { margin-top: 23px; font-size: 30px; line-height: 43px; }
+.project-card__description { margin-top: 17px; font-size: 20px; line-height: 29px; }
+.footer { height: 570px; padding-top: 244px; background: #fff; }
+.footer::before { content: ""; position: absolute; inset: -61px 0 auto; height: 691px; background: url("./assets/footer-sand.png") left top / 101.9% 141.63% no-repeat; }
+.footer__message { position: relative; color: #000; font-size: 64px; font-weight: 400; line-height: 1.28; text-align: center; }
+@media (max-width: 1600px) {
+  .profile { height: auto; padding-bottom: 110px; }
+  .profile__layout { grid-template-columns: minmax(280px, 344px) minmax(0, 1fr); gap: clamp(24px, 3vw, 73px); }
+  .profile__details { height: auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 24px; }
+  .about-card { grid-column: 1 / -1; width: 100%; height: auto; min-height: 208px; }
+  .about-card p { font-size: clamp(24px, 2vw, 32px); }
+  .training-cards, .skills-card { position: static; }
+  .training-card, .skills-card { width: 100%; height: auto; min-height: 150px; }
+  .skills-card__tools { gap: 8px; flex-wrap: wrap; }
+  .skills-card h3 { font-size: clamp(18px, 1.6vw, 25px); }
+  .training-card p { margin-left: 0; font-size: 16px; }
+  .works { height: auto; padding-bottom: 87px; }
+}
+@media (max-width: 1050px) {
+  .cover { height: auto; aspect-ratio: 1920 / 950; }
+  .cover__art { top: -4.947%; height: 113.789%; }
+  .profile__layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .portrait-card { width: 344px; }
+  .profile__details { margin-top: 0; }
+  .works__grid { gap: 16px; }
+  .project-card { height: auto; padding: 20px; }
+  .project-card > img { height: 300px; }
+  .project-card h3 { font-size: 24px; }
+  .footer { height: 430px; padding-top: 180px; }
+  .footer__message { font-size: 48px; }
+}
+@media (max-width: 700px) {
+  .profile__inner, .works__inner { width: calc(100% - 40px); }
+  .profile h2, .works h2 { font-size: clamp(32px, 9vw, 42px); line-height: 1.2; }
+  .profile h2 { padding-top: 55px; }
+  .profile__layout { margin-top: 25px; }
+  .portrait-card { width: min(100%, 344px); }
+  .portrait-card__photo { width: calc(100% + 8px); }
+  .portrait-card h3 { font-size: clamp(20px, 6.8vw, 27px); }
+  .profile__details { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .about-card { min-height: 180px; padding: 24px; }
+  .about-card p { font-size: 22px; line-height: 1.8; word-break: keep-all; }
+  .training-cards { gap: 17px; }
+  .training-card { min-height: 150px; }
+  .skills-card { padding: 24px; }
+  .skills-card h3 { font-size: 19px; }
+  .skills-card__badges { margin-top: 35px; }
+  .skills-card__tools { margin-top: 35px; gap: 8px; }
+  .works__description { font-size: 16px; line-height: 1.5; }
+  .works__grid { grid-template-columns: 1fr; margin-top: 35px; gap: 20px; }
+  .project-card > img { height: min(83vw, 430px); }
+  .project-card__index { margin-top: 24px; font-size: 15px; }
+  .project-card h3 { margin-top: 16px; font-size: 25px; line-height: 1.5; }
+  .project-card__description { margin-top: 10px; font-size: 17px; }
+  .footer { height: 300px; padding-top: 125px; }
+  .footer__message { font-size: clamp(26px, 6.5vw, 42px); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
